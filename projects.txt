@@ -1,0 +1,10 @@
+1- Dae => Daawah App For New Muslims. [Auth, Social Apps Flow, Secured].
+2- KureBox => For Korean Skin Care and All Products. [Auth, Payments, Social Media Flow, Reward System].
+3- FocusFlow => Time Reminder, Tasks, Clock. [Noo Auth, No Internet Required].
+4- MoodCast => Mood Based On Weather Seggestions. [No Auth, Weather Api].
+5- StudyMed => For Med Students, search, ai, and more. [Auth, Api's, AI].
+6- FeedX => for movies and manga and anime.[No Auth, Api's].
+7- Whisper Circle => for people sharing there thoughts and feeling and get support from the others. [Auth, Social Media Flow, Anonymously Users].
+8- Laza => Clothing Store  with payment 'stripe, paypal'. [No Auth, Api's, Secured Payments].
+
+10- Healthy Me => for health.

@@ -1,0 +1,6 @@
+1- localization
+2- theme and colors
+3- app ui 
+4- source api's 
+5- ai api
+6- list of packages we need

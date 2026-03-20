@@ -1,0 +1,207 @@
+🧩 Flutter Fundamentals
+
+ما الفرق بين Widget و Element و RenderObject؟
+
+متى يتم استدعاء initState و dispose؟
+
+ما هو الفرق بين hot reload و hot restart؟
+
+ما الفرق بين const و final في بناء الواجهات؟
+
+ماذا يفعل buildContext بالضبط؟
+
+ما الفرق بين InheritedWidget و Provider؟
+
+ما هو الفرق بين MaterialApp و CupertinoApp؟
+
+كيف يمكن عمل custom theme (dark/light)؟
+
+كيف يعمل نظام الـ Navigator في Flutter؟
+
+ما الفرق بين pushReplacement و pushAndRemoveUntil؟
+
+⚙️ Dart & Async
+
+ما الفرق بين Future, Stream, و Isolate؟
+
+متى تستخدم async* بدلاً من async؟
+
+ما الفرق بين await for و StreamSubscription.listen()؟
+
+ما هو microtask queue؟
+
+ما الذي يجعل Dart لغة single-threaded؟
+
+كيف تتعامل مع الأخطاء في Futures؟
+
+ما الفرق بين try-catch و onError()؟
+
+كيف يعمل الـ compute() function؟
+
+متى تفضل استخدام isolates؟
+
+كيف تكتب كود non-blocking في Flutter؟
+
+🧠 State Management (Flutter_Bloc, Provider, Riverpod, GetX)
+
+كيف يعمل flutter_bloc داخلياً؟
+
+ما هو Cubit؟ ومتى تستخدمه بدلاً من Bloc؟
+
+كيف تتعامل مع side effects في Bloc؟
+
+ما الفرق بين BlocBuilder و BlocListener؟
+
+كيف تعمل HydratedBloc؟
+
+ما هي أفضل طريقة لحقن الـ Repository داخل Bloc؟
+
+ما الفرق بين ScopedModel و Provider؟
+
+كيف تعمل watch/read في Riverpod؟
+
+كيف تربط GetX مع APIs؟
+
+ما الفرق بين stateful logic و reactive logic؟
+
+كيف تكتب Unit Test للـ Cubit؟
+
+هل Bloc مناسب لكل الحالات؟ متى لا تستخدمه؟
+
+كيف تتعامل مع complex UI states (مثل loading + success + error بنفس الشاشة)؟
+
+كيف تمنع إعادة البناء غير الضرورية مع BlocBuilder؟
+
+كيف توحد Events متعددة في Stream واحد داخل Bloc؟
+
+🏗️ Architecture & Clean Code
+
+كيف تطبق clean architecture في Flutter؟
+
+ما الفرق بين MVVM و MVC و MVI؟
+
+ما هي طبقات Domain و Data و Presentation؟
+
+كيف تفصل الـ logic عن UI؟
+
+ما الفرق بين Repository و Service؟
+
+ما هو dependency injection وكيف تطبقه في Flutter؟
+
+ما هو get_it package ولماذا يستخدم؟
+
+ما أهمية الـ abstraction في بناء التطبيقات الكبيرة؟
+
+ما الفرق بين DTO و Entity؟
+
+كيف تستخدم SOLID principles في Flutter؟
+
+🧪 Testing
+
+ما الفرق بين unit, widget, و integration tests؟
+
+كيف تختبر Bloc؟
+
+كيف تعمل mock للـ API؟
+
+كيف تستخدم mocktail أو Mockito؟
+
+ما هي golden tests؟
+
+كيف تختبر navigation؟
+
+كيف تختبر asynchronous code؟
+
+كيف تعمل CI/CD لاختبار الكود عند كل commit؟
+
+ما أهمية code coverage؟
+
+كيف تكتب snapshot tests؟
+
+🚀 Optimization
+
+كيف تقلل من حجم APK/IPA؟
+
+ما هو jank؟ وكيف تمنعه؟
+
+ما الفرق بين const widgets و العادية؟
+
+متى تستخدم RepaintBoundary؟
+
+كيف تستعمل Flutter DevTools لتحليل الأداء؟
+
+ما هو Skia وكيف يؤثر على الأداء؟
+
+ما الفرق بين rebuild و repaint؟
+
+كيف تتعامل مع memory leaks؟
+
+كيف تقلل من rebuilds في ListView.builder؟
+
+كيف تتعامل مع الصور الكبيرة والأداء الضعيف؟
+
+🧱 Native Integration & Platform Channels
+
+ما الفرق بين MethodChannel و EventChannel؟
+
+كيف ترسل بيانات من Flutter إلى Kotlin/Swift؟
+
+كيف تستدعي كود native لقراءة sensor؟
+
+كيف تضيف native SDK داخل Flutter؟
+
+ما الفرق بين Flutter plugin و package؟
+
+كيف تبني custom platform plugin؟
+
+كيف تتعامل مع permissions عبر platform channels؟
+
+كيف تبني bridge بين Flutter و native UI؟
+
+كيف تستدعي native notifications؟
+
+كيف تتعامل مع background tasks في Android/iOS؟
+
+💬 Problem Solving & Design Patterns
+
+كيف تطبق Singleton في Flutter؟
+
+ما الفرق بين Factory و Abstract Factory؟
+
+ما هو Observer pattern؟ وكيف يطبق في Flutter؟
+
+ما هو Command pattern؟
+
+ما هو Dependency Inversion Principle؟
+
+ما الفرق بين composition و inheritance؟
+
+ما الفرق بين adapter و bridge pattern؟
+
+كيف تبني plugin architecture لمشروعك؟
+
+كيف تتعامل مع race conditions في async operations؟
+
+كيف تكتب resilient code في Flutter؟
+
+💼 Recruiter Deep Dives
+
+صف لي كيف تبني نظام Authentication كامل باستخدام Bloc.
+
+كيف تبني feature modular architecture؟
+
+كيف تتعامل مع offline caching؟
+
+ما هو API pagination؟ وكيف تنفذه؟
+
+كيف تبني reusable widgets؟
+
+كيف تتعامل مع push notifications؟
+
+كيف تنفذ Dynamic Theming؟
+
+كيف تبني responsive UI على كل الشاشات؟
+
+كيف تبني animations احترافية بدون lag؟
+
+كيف تصمم architecture جاهزة للتوسع (scalable)?
